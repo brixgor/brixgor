@@ -1,16 +1,12 @@
-## Hi there 👋
+## David Fernandez
 
-<!--
-**brixgor/brixgor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| | |
+| :--- | :--- |
+| **Role** | Full-Stack Developer |
+| **Location** | Lisbon, Portugal |
+| **Stack** | C# · Lua · PostgreSQL · Git |
+| **Learning** | Docker |
+| **Building** | a language-learning bot |
+| **Offline** | board games |
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Read the error. Then read it again.
